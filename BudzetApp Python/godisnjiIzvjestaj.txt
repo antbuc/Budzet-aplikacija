@@ -1,0 +1,21 @@
+
+IZVJEŠTAJ ZA CIJELU GODINU 2025.
+--------------------------------------------------
+2025-10-05 | prihod  |   900.00 | studentski posao
+2025-10-10 | trošak  |   350.00 | stanarina
+2025-11-04 | prihod  |   200.00 | stipendija
+2025-11-15 | trošak  |    30.00 | mobitel
+2025-12-07 | prihod  |   100.00 | poklon
+2025-12-09 | trošak  |   100.00 | hrana
+2025-12-10 | trošak  |   350.00 | stanarina
+2025-12-13 | trošak  |   200.00 | izlazak
+2025-12-15 | prihod  |   600.00 | studentski posao
+--------------------------------------------------
+
+Ukupni Balans za cijelu godinu 2025. : 770.00€
+
+PODJELA TROŠKOVA U GODINI: 2025.
+TOŠKOVI: 1030.00€		 PRIHODI: 1800.00€
+
+TROŠKOVI: min: 100.00€		 Max: 350.00€		 AVG: 206.00€
+PRIHODI: min: 100.00€		 Max:  900.00€		 AVG: 450.00€

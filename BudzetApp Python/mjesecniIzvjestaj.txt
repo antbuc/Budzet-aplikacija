@@ -1,0 +1,17 @@
+
+IZVJEŠTAJ ZA 12/2025
+--------------------------------------------------
+2025-12-07 | prihod  |   100.00 | poklon
+2025-12-09 | trošak  |   100.00 | hrana
+2025-12-10 | trošak  |   350.00 | stanarina
+2025-12-13 | trošak  |   200.00 | izlazak
+2025-12-15 | prihod  |   600.00 | studentski posao
+--------------------------------------------------
+
+Balans za ovaj mjesec iznosi: 50.00 (€)
+
+PODJELA TROŠKOVA U mjesecu 12.:
+TOŠKOVI: 650.00 € 		PRIHODI: 700.00€
+
+TROŠKOVI: min: 100.00€		 Max: 350.00€		 AVG: 216.67€
+PRIHODI: min: 100.00€		 Max:  600.00€		 AVG: 350.00€

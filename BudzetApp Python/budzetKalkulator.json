@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "datum": "2025-10-05",
+    "iznos": "900.00",
+    "kategorija": "studentski posao",
+    "vrsta": "prihod"
+  },
+  {
+    "id": 2,
+    "datum": "2025-10-10",
+    "iznos": "350.00",
+    "kategorija": "stanarina",
+    "vrsta": "tro\u0161ak"
+  },
+  {
+    "id": 3,
+    "datum": "2025-11-04",
+    "iznos": "200.00",
+    "kategorija": "stipendija",
+    "vrsta": "prihod"
+  },
+  {
+    "id": 4,
+    "datum": "2025-11-15",
+    "iznos": "30.00",
+    "kategorija": "mobitel",
+    "vrsta": "tro\u0161ak"
+  },
+  {
+    "id": 7,
+    "datum": "2025-12-07",
+    "iznos": "100.00",
+    "kategorija": "poklon",
+    "vrsta": "prihod"
+  },
+  {
+    "id": 9,
+    "datum": "2025-12-09",
+    "iznos": "100.00",
+    "kategorija": "hrana",
+    "vrsta": "tro\u0161ak"
+  },
+  {
+    "id": 8,
+    "datum": "2025-12-10",
+    "iznos": "350.00",
+    "kategorija": "stanarina",
+    "vrsta": "tro\u0161ak"
+  },
+  {
+    "id": 6,
+    "datum": "2025-12-13",
+    "iznos": "200.00",
+    "kategorija": "izlazak",
+    "vrsta": "tro\u0161ak"
+  },
+  {
+    "id": 5,
+    "datum": "2025-12-15",
+    "iznos": "600.00",
+    "kategorija": "studentski posao",
+    "vrsta": "prihod"
+  }
+]
